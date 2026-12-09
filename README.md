@@ -109,6 +109,7 @@ Tools and platforms used for browser-based scraping and data extraction.
 
 Cloud-hosted browsers, browser grids, and testing platforms for running browser automation across different browsers, devices, operating systems, and environments.
 
+- [AdsCrawl](https://www.adscrawl.net/) - Managed Chromium browser API for Playwright, Puppeteer, CDP, and web data extraction.
 - [Browserbase](https://www.browserbase.com) - Cloud browser platform for browser automation and AI agents.
 - [Browserless](https://www.browserless.io) - Hosted browser automation service for Puppeteer and Playwright.
 - [BrowserStack](https://www.browserstack.com) - Cross-browser and real device testing platform.
