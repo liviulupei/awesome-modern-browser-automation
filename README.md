@@ -69,6 +69,7 @@ Tools that help AI agents inspect, control, or automate browsers.
 - [Steel Browser](https://github.com/steel-dev/steel-browser) - Browser API and sandbox for AI agents.
 - [Browserbase](https://www.browserbase.com) - Cloud browser infrastructure for browser automation and AI agents.
 - [Browserless](https://www.browserless.io) - Hosted browser automation infrastructure for Puppeteer and Playwright.
+- [Saffron Browser](https://saffronbrowser.com) - Hosted browser automation and capture API over HTTPS and MCP with offline-verifiable Ed25519-signed execution receipts.
 
 ---
 
